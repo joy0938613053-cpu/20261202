@@ -1,0 +1,22 @@
+<!DOCTYPE html> <!-- 宣告文件類型為 HTML5 -->
+<html lang="zh-TW"> <!-- 設定網頁語言為繁體中文 -->
+<head> <!-- 網頁標頭區塊開始 -->
+  <meta charset="UTF-8"> <!-- 設定網頁編碼為 UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 設定響應式視口比例 -->
+  <title>Three.js 與 p5.js 低多邊形 3D 場景</title> <!-- 設定網頁標題 -->
+  <style> /* 內嵌 CSS 樣式開始 */
+    body { /* 針對網頁主體設定樣式 */
+      margin: 0; /* 移除預設外邊距 */
+      padding: 0; /* 移除預設內邊距 */
+      overflow: hidden; /* 隱藏捲軸避免畫面晃動 */
+      background-color: #b3e5fc; /* 設定背景顏色為淡藍色 */
+    } /* body 樣式結束 */
+  </style> <!-- 內嵌 CSS 樣式結束 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script> <!-- 載入 p5.js 核心函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script> <!-- 載入 Three.js 核心函式庫 -->
+</head> <!-- 網頁標頭區塊結束 -->
+<body> <!-- 網頁主體區塊開始 -->
+  <script src="scene.js"></script> <!-- 引入場景與物件建構的 scene.js 檔案 -->
+  <script src="sketch.js"></script> <!-- 引入主程式與攝影機控制的 sketch.js 檔案 -->
+</body> <!-- 網頁主體區塊結束 -->
+</html> <!-- HTML 文件結束 -->
